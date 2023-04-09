@@ -1,0 +1,1 @@
+Social network project with uploading and displaying images, comments, likes, registration
